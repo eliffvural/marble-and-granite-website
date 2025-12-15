@@ -17,7 +17,7 @@ export default function FethiyePage() {
     <>
       <Navbar />
 
-      <section className="relative h-[60vh] min-h-[500px] w-full overflow-hidden">
+      <section className="relative constrain-hero-sm w-full overflow-hidden">
         <Image
           src="/images/img-20251214-wa0082.jpg"
           alt="Fethiye Mermer Granit"
@@ -31,7 +31,7 @@ export default function FethiyePage() {
             <div className="inline-block px-4 py-2 bg-white/10 backdrop-blur-md rounded-full text-sm font-medium border border-white/20 mb-6">
               Fethiye Bölgesi
             </div>
-            <h1 className="text-5xl md:text-7xl font-serif font-bold mb-6 text-balance">
+            <h1 className="text-4xl md:text-6xl font-serif font-bold mb-6 text-balance">
               Fethiye Mermer & Granit Hizmetleri
             </h1>
             <p className="text-xl md:text-2xl text-white/90 max-w-3xl mx-auto mb-8">

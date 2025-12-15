@@ -126,3 +126,35 @@
     @apply bg-background text-foreground;
   }
 }
+
+/* Utility classes to keep hero and large images visually balanced */
+@layer utilities {
+  .constrain-hero {
+    height: 70vh;
+    min-height: 360px;
+  }
+  @media (min-width: 768px) {
+    .constrain-hero {
+      height: 60vh;
+    }
+  }
+  @media (min-width: 1024px) {
+    .constrain-hero {
+      height: 55vh;
+    }
+  }
+
+  .constrain-hero-sm {
+    height: 45vh;
+    min-height: 320px;
+  }
+  @media (min-width: 768px) {
+    .constrain-hero-sm {
+      height: 55vh;
+    }
+  }
+
+  .img-max-h-480 {
+    max-height: 480px;
+  }
+}
